@@ -31,5 +31,13 @@
   "sha256": "29edf368eb0fd483c29dbe9a2b319b3cdb2e06100ffdc93df0fc42cef0d9cbba",
   "style": "window",
   "font": "Satisfy"
+ },
+ "2026-11-29": {
+  "v": "vid/daily/2026-11-29.mp4",
+  "line": "Missing you so much more than yesterday.",
+  "sha256": "a5f56451a0f217da9e07115944e56eb79cbaa54d3ed050a94d2706cf7ff517f6",
+  "style": "beads",
+  "font": "Great Vibes",
+  "pick": "meadow"
  }
 }
