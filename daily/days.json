@@ -42,10 +42,10 @@
  },
  "2026-11-30": {
   "v": "vid/daily/2026-11-30.mp4",
-  "line": "I hope you know everythings working out in your favor even if it doesnt seem like it.",
-  "sha256": "02e8befe71e24542ef13324ec1ceb46d04dcb9ade1b3e186f362950bf74fb38d",
-  "style": "fine",
-  "font": "Caveat",
-  "pick": "kitty"
+  "line": "If i could id give you real flowers every single day.",
+  "sha256": "36e8cfad06f8c7f95a6e6a5d28349b268e5065fc7977336c0c65e1e762a25b3d",
+  "style": "hearts",
+  "font": "Dancing Script",
+  "pick": "bunny"
  }
 }
