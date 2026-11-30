@@ -857,7 +857,7 @@ const LINE_FONTS = [["Dancing Script", "700"], ["Great Vibes", "400"], ["Pacific
 function pickFont(name) { const f = LINE_FONTS.find(x => x[0] === name) || LINE_FONTS[0]; return { f: f[0], w: f[1] }; }
 function startVideo(kind, style, daily) {
   const file = kind + "-" + (style === "trippy" ? "window" : style);
-  if (!PREVIEW) videoLog(kind);
+  if (!PREVIEW) videoLog(daily && daily.pick && MAKING[daily.pick] ? daily.pick : kind);   // a pushed day types its own pick's line (11-29)
   canvas.style.visibility = "hidden";
   statusEl.textContent = "♥  " + todaysNote() + "  ♥";
   pv = document.createElement("video");
