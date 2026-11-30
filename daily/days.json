@@ -47,5 +47,13 @@
   "style": "hearts",
   "font": "Dancing Script",
   "pick": "bunny"
+ },
+ "2026-12-01": {
+  "v": "vid/daily/2026-12-01.mp4",
+  "line": "I love you so much baby, dont let anyone ruin your day.",
+  "sha256": "d4b57341f3d64e337792066ada08cc40f0a625835a6411b81d05c181bb6dd4a3",
+  "style": "fine",
+  "font": "Pacifico",
+  "pick": "lemon-roses"
  }
 }
