@@ -829,7 +829,10 @@ async function loadDaily() {
   try {
     const r = await fetch("daily/days.json", { cache: "no-cache" });
     if (!r.ok) return null;
-    const e = (await r.json())[key];
+    const all = await r.json();
+    let e = all[key];
+    // no bouquet pushed for this day: replay the newest pushed day, never the old 11-18 schedule (12-07: its violet-window was never uploaded, black page)
+    if (!e || !e.v) { const past = Object.keys(all).filter(k => k <= key && all[k] && all[k].v).sort(); e = past.length ? all[past[past.length - 1]] : null; }
     return e && e.v ? e : null;
   } catch (e) { return null; }
 }
