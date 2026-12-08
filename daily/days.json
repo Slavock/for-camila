@@ -62,5 +62,13 @@
   "sha256": "0df175cd02b728f645ca1008e9de958ce70de8e7fab399a0d52061b0f86e57d2",
   "style": "holo",
   "font": "Dancing Script"
+ },
+ "2026-12-08": {
+  "v": "vid/daily/2026-12-08.mp4",
+  "line": "I am that girl. Perfect, brilliant, unstoppable.",
+  "sha256": "a6526eabca4a5b75e5a8b8557d808bc71abee4c31f7081d49abd3f6f13058907",
+  "style": "holoplus",
+  "font": "Dancing Script",
+  "pick": "teddy-sunflowers"
  }
 }
