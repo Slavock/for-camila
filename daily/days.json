@@ -70,5 +70,13 @@
   "style": "holoplus",
   "font": "Dancing Script",
   "pick": "teddy-sunflowers"
+ },
+ "2026-12-09": {
+  "v": "vid/daily/2026-12-09.mp4",
+  "line": "I love you so much",
+  "sha256": "0d08871956a728778b5b48b1d08c68b81eb67c43d4e65380f8a5755b8369b6a0",
+  "style": "window",
+  "font": "Dancing Script",
+  "pick": "bouquet"
  }
 }
