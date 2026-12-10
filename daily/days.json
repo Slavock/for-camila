@@ -78,5 +78,13 @@
   "style": "window",
   "font": "Dancing Script",
   "pick": "bouquet"
+ },
+ "2026-12-10": {
+  "v": "vid/daily/2026-12-10.mp4",
+  "line": "You make the hard days easier",
+  "sha256": "6c13ccdc95e463053ac21c3261685867509fd1d9e2a97e34267938e48f87ab48",
+  "style": "fine",
+  "font": "Caveat",
+  "pick": "lemon-wildflowers"
  }
 }
