@@ -86,5 +86,13 @@
   "style": "fine",
   "font": "Caveat",
   "pick": "lemon-wildflowers"
+ },
+ "2026-12-11": {
+  "v": "vid/daily/2026-12-11.mp4",
+  "line": "Can't wait to see you",
+  "sha256": "e93eb351d7ce084c1fa057695a4319ce9fe86012f3f386bc12a3158e9fe05bad",
+  "style": "trippy",
+  "font": "Great Vibes",
+  "pick": "bunny-peonies"
  }
 }
