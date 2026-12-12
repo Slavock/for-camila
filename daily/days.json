@@ -94,5 +94,13 @@
   "style": "trippy",
   "font": "Great Vibes",
   "pick": "bunny-peonies"
+ },
+ "2026-12-12": {
+  "v": "vid/daily/2026-12-12.mp4",
+  "line": "Missing you a little more than yesterday",
+  "sha256": "e955f74747da752b17a77e01585d4fdbc71d9ecf80c83a9dabdfdb1fdcd175c0",
+  "style": "holo",
+  "font": "Dancing Script",
+  "pick": "aurora"
  }
 }
