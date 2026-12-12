@@ -1083,8 +1083,45 @@ function dragEnd(x, y) {
     if (hint) { hint.remove(); hint = null; }
   };
   ["touchstart", "touchend", "click"].forEach(t => window.addEventListener(t, kick, { passive: true }));
+  // (12-11 23:4x his "it should automatically be spinning"): Low Power Mode blocks every video, but not an animated image. If the
+  // bouquet is not playing 1.5 s in, each video is shown as its animated WebP twin (vid/daily/<date>.webp), same look, no tap needed.
+  let seenAt = 0;
+  const waitPv = setInterval(() => {                                   // pv appears once days.json is read; give it 1.5 s to play
+    if (!pv) return;
+    if (!seenAt) seenAt = performance.now();
+    if (!pv.paused) { clearInterval(waitPv); return; }
+    if (performance.now() - seenAt < 1500) return;
+    clearInterval(waitPv);
+    toImages();
+  }, 250);
+  setTimeout(() => clearInterval(waitPv), 20000);
+  const toImages = () => {
+    const vs = [...document.querySelectorAll("video")];
+    const pairs = [];
+    vs.forEach(v => {
+      const src = (v.currentSrc || v.src || "").replace(/\.mp4(\?.*)?$/, ".webp");
+      if (!/\.webp$/.test(src)) return;
+      const im = new Image();
+      im.className = v.className; im.alt = ""; im.decoding = "async";
+      im.style.cssText = v.style.cssText;
+      im.onload = () => { v.style.display = "none"; };
+      im.onerror = () => { im.remove(); };
+      im.src = src;
+      v.parentNode.insertBefore(im, v);
+      pairs.push([v, im]);
+    });
+    if (pairs.length) {
+      const sync = setInterval(() => pairs.forEach(([v, im]) => {     // keep the intro's hide/reveal and zoom on the image too
+        if (!im.isConnected) return;
+        const keep = v.style.display; v.style.display = ""; im.style.cssText = v.style.cssText; v.style.display = keep;
+      }), 250);
+      pv.addEventListener("playing", () => {                             // a real tap later: back to the video
+        clearInterval(sync); pairs.forEach(([v, im]) => { im.remove(); v.style.display = ""; });
+      }, { once: true });
+    }
+  };
   setTimeout(() => {
-    if (!pv || !pv.paused) return;
+    if (!pv || !pv.paused || document.querySelector("img.trip, img[src$='.webp']")) return;
     hint = document.createElement("div");
     hint.textContent = "tap anywhere ♥";
     hint.style.cssText = "position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom, 0px) + 18px);text-align:center;z-index:60;color:#ffc2e6;font:600 15px system-ui,-apple-system,sans-serif;text-shadow:0 0 8px #ff6fc8;pointer-events:none";
