@@ -1070,6 +1070,28 @@ function dragEnd(x, y) {
     lastTap = now;
   }
 }
+// (12-11) iPhones in Low Power Mode refuse even muted autoplay and paint their own big play button over the bouquet (his phone,
+// 19% battery). Never show that button; the first touch anywhere starts every video; a small pink hint asks for that touch.
+(() => {
+  const st = document.createElement("style");
+  st.textContent = "video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}" +
+    "video::-webkit-media-controls{display:none!important}video::-webkit-media-controls-panel{display:none!important}";
+  document.head.appendChild(st);
+  let hint = null;
+  const kick = () => {
+    document.querySelectorAll("video").forEach(v => { if (v.paused) v.play().catch(() => {}); });
+    if (hint) { hint.remove(); hint = null; }
+  };
+  ["touchstart", "touchend", "click"].forEach(t => window.addEventListener(t, kick, { passive: true }));
+  setTimeout(() => {
+    if (!pv || !pv.paused) return;
+    hint = document.createElement("div");
+    hint.textContent = "tap anywhere ♥";
+    hint.style.cssText = "position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom, 0px) + 18px);text-align:center;z-index:60;color:#ffc2e6;font:600 15px system-ui,-apple-system,sans-serif;text-shadow:0 0 8px #ff6fc8;pointer-events:none";
+    document.body.appendChild(hint);
+    pv.addEventListener("playing", () => { if (hint) { hint.remove(); hint = null; } }, { once: true });
+  }, 6000);
+})();
 window.addEventListener("touchstart", e => { const t = e.changedTouches[0]; dragStart(t.clientX, t.clientY); }, { passive: true });
 window.addEventListener("touchmove", e => { e.preventDefault(); dragMove(e.changedTouches[0].clientX); }, { passive: false });
 window.addEventListener("touchend", e => { const t = e.changedTouches[0]; dragEnd(t.clientX, t.clientY); }, { passive: true });
