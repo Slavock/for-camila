@@ -102,5 +102,13 @@
   "style": "holo",
   "font": "Dancing Script",
   "pick": "aurora"
+ },
+ "2026-12-13": {
+  "v": "vid/daily/2026-12-13.mp4",
+  "line": "Nothing blooms the way you do.",
+  "sha256": "c9df0afbec6236ee5529fa45868b3ccccf6ae17a6ab96c9a1c6e1ef081a2f0f4",
+  "style": "holoplus",
+  "font": "Playball",
+  "pick": "velvet"
  }
 }
