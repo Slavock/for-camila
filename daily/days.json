@@ -110,5 +110,13 @@
   "style": "holoplus",
   "font": "Playball",
   "pick": "garnet"
+ },
+ "2026-12-14": {
+  "v": "vid/daily/2026-12-14.mp4",
+  "line": "I love you so so so so so so so so so so fricking much",
+  "sha256": "e955f74747da752b17a77e01585d4fdbc71d9ecf80c83a9dabdfdb1fdcd175c0",
+  "style": "holo",
+  "font": "Dancing Script",
+  "pick": "aurora"
  }
 }
