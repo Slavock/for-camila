@@ -126,5 +126,13 @@
   "style": "holo",
   "font": "Great Vibes",
   "pick": "blush"
+ },
+ "2026-12-16": {
+  "v": "vid/daily/2026-12-16.mp4",
+  "line": "My love is like a red, red rose",
+  "sha256": "c3b840b3d35721cd88194e1affde2124fad9f95c92f2f1da486fc3e6c16e1ac9",
+  "style": "window",
+  "font": "Caveat",
+  "pick": "aurora"
  }
 }
