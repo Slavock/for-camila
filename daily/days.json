@@ -174,5 +174,13 @@
   "style": "holo",
   "font": "Great Vibes",
   "pick": "sunlit"
+ },
+ "2026-12-23": {
+  "v": "vid/daily/2026-12-23.mp4",
+  "line": "Me and you. That's the whole plan.",
+  "sha256": "7c55866d149147bcaeb08f9b2ab9d536c034e6a10561942229b41d814e66ac5f",
+  "style": "holo",
+  "font": "Dancing Script",
+  "pick": "pearl"
  }
 }
