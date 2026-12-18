@@ -134,5 +134,13 @@
   "style": "window",
   "font": "Caveat",
   "pick": "aurora"
+ },
+ "2026-12-18": {
+  "v": "vid/daily/2026-12-18.mp4",
+  "line": "I like who I am around you",
+  "sha256": "e955f74747da752b17a77e01585d4fdbc71d9ecf80c83a9dabdfdb1fdcd175c0",
+  "style": "holo",
+  "font": "Dancing Script",
+  "pick": "aurora"
  }
 }
