@@ -150,5 +150,13 @@
   "style": "holo",
   "font": "Pacifico",
   "pick": "lantern"
+ },
+ "2026-12-20": {
+  "v": "vid/daily/2026-12-20.mp4",
+  "line": "Proud of you. Always.",
+  "sha256": "1f5c6a44b720618d017504a373dcd29fb66ed3dae12a5c651527c4979dc7e344",
+  "style": "holo",
+  "font": "Great Vibes",
+  "pick": "moth"
  }
 }
