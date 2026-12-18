@@ -137,10 +137,9 @@
  },
  "2026-12-18": {
   "v": "vid/daily/2026-12-18.mp4",
-  "line": "I like who I am around you",
-  "sha256": "e955f74747da752b17a77e01585d4fdbc71d9ecf80c83a9dabdfdb1fdcd175c0",
-  "style": "holo",
-  "font": "Dancing Script",
-  "pick": "aurora"
+  "line": "You're beautiful, inside and out",
+  "sha256": "29edf368eb0fd483c29dbe9a2b319b3cdb2e06100ffdc93df0fc42cef0d9cbba",
+  "style": "window",
+  "font": "Pacifico"
  }
 }
