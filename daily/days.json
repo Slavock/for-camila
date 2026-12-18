@@ -158,5 +158,13 @@
   "style": "holo",
   "font": "Great Vibes",
   "pick": "moth"
+ },
+ "2026-12-21": {
+  "v": "vid/daily/2026-12-21.mp4",
+  "line": "Thinking about you. Again. Obviously.",
+  "sha256": "2eabc30ee28b6d1224300ba1e2012e5d436e776e227c9e4667b9d75e3b0cd2b2",
+  "style": "holo",
+  "font": "Pacifico",
+  "pick": "sapphire"
  }
 }
