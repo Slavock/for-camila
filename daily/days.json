@@ -138,8 +138,9 @@
  "2026-12-18": {
   "v": "vid/daily/2026-12-18.mp4",
   "line": "You're beautiful, inside and out",
-  "sha256": "29edf368eb0fd483c29dbe9a2b319b3cdb2e06100ffdc93df0fc42cef0d9cbba",
-  "style": "window",
-  "font": "Pacifico"
+  "sha256": "462e72472c13c7f5ad9e49d95564cfa4b9993b3c84c0695eb7a6bf5e462bb08a",
+  "style": "holo",
+  "font": "Pacifico",
+  "pick": "plum"
  }
 }
