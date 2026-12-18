@@ -142,5 +142,13 @@
   "style": "holo",
   "font": "Pacifico",
   "pick": "plum"
+ },
+ "2026-12-19": {
+  "v": "vid/daily/2026-12-19.mp4",
+  "line": "You're stuck with me, sorry not sorry ♥",
+  "sha256": "e7b599e91cf63166c18761ef675217dabc0839bf76456ffad8cce2e7dd0dff7d",
+  "style": "holo",
+  "font": "Pacifico",
+  "pick": "lantern"
  }
 }
