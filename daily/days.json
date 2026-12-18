@@ -166,5 +166,13 @@
   "style": "holo",
   "font": "Pacifico",
   "pick": "sapphire"
+ },
+ "2026-12-22": {
+  "v": "vid/daily/2026-12-22.mp4",
+  "line": "You make every day feel like a good day.",
+  "sha256": "df88330ef3ff8fcaab6149a68a98b8a12a26fa5b8406cc6ba4776629ec83af27",
+  "style": "holo",
+  "font": "Great Vibes",
+  "pick": "sunlit"
  }
 }
