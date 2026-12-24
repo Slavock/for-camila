@@ -182,5 +182,12 @@
   "style": "holo",
   "font": "Dancing Script",
   "pick": "pearl"
+ },
+ "2026-12-24": {
+  "v": "vid/daily/2026-12-24.mp4",
+  "line": "I am her. Every room I walk into knows it.",
+  "sha256": "9e502944ce09674dae01ae350cf771ab4c5231ef45ea61bd266cb21ca0172225",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
