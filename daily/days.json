@@ -189,5 +189,12 @@
   "sha256": "9e502944ce09674dae01ae350cf771ab4c5231ef45ea61bd266cb21ca0172225",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2026-12-25": {
+  "v": "vid/daily/2026-12-25.mp4",
+  "line": "I am limitless. Today bends to me.",
+  "sha256": "f32deb5f1f454a627c6bc202d35cb9b179085960907009f520a06651b9fb32c3",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
