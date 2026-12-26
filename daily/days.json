@@ -196,5 +196,12 @@
   "sha256": "f32deb5f1f454a627c6bc202d35cb9b179085960907009f520a06651b9fb32c3",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2026-12-26": {
+  "v": "vid/daily/2026-12-26.mp4",
+  "line": "I am perfect, I am intelligent, I am untouchable.",
+  "sha256": "39f1163406df94ab8b97381b8fd01bbd84d4e27a3a3686082aa27ca57c2ed1c7",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
