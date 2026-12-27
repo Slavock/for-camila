@@ -203,5 +203,12 @@
   "sha256": "39f1163406df94ab8b97381b8fd01bbd84d4e27a3a3686082aa27ca57c2ed1c7",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2026-12-27": {
+  "v": "vid/daily/2026-12-27.mp4",
+  "line": "I am built for big things, and today is one.",
+  "sha256": "3e25f9f55fd30195f3e9bd1097f1457d8352407823d6191bcaa12eb627516283",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
