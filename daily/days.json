@@ -210,5 +210,12 @@
   "sha256": "3e25f9f55fd30195f3e9bd1097f1457d8352407823d6191bcaa12eb627516283",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2026-12-28": {
+  "v": "vid/daily/2026-12-28.mp4",
+  "line": "I hope today is as soft and lovely as you are ♥",
+  "sha256": "9664df464ade9ad1274edf62ef2f5e167fb2e3a73bc194e961ccc757332d6bb8",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
