@@ -217,5 +217,12 @@
   "sha256": "9664df464ade9ad1274edf62ef2f5e167fb2e3a73bc194e961ccc757332d6bb8",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2026-12-29": {
+  "v": "vid/daily/2026-12-29.mp4",
+  "line": "If I could give you one thing, it'd be seeing yourself the way I see you.",
+  "sha256": "a1bdf82cb48bd74c63d79532f22b8a65b4ff62d7b7dce6885a2b2423dee571a1",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
