@@ -224,5 +224,12 @@
   "sha256": "a1bdf82cb48bd74c63d79532f22b8a65b4ff62d7b7dce6885a2b2423dee571a1",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2026-12-30": {
+  "v": "vid/daily/2026-12-30.mp4",
+  "line": "Every day with you in it is a good one ♥",
+  "sha256": "1f00c51575181d2c3168ca4b11f2f82f2fb19eda71f0baf776c537ccbc93e2d7",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
