@@ -231,5 +231,12 @@
   "sha256": "1f00c51575181d2c3168ca4b11f2f82f2fb19eda71f0baf776c537ccbc93e2d7",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2026-12-31": {
+  "v": "vid/daily/2026-12-31.mp4",
+  "line": "I fall for you a little more every single day.",
+  "sha256": "df1dbf6ac77ec651370de234abf7f38b7a7b1814c3ad5911d12ace457c7f99fd",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
