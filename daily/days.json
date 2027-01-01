@@ -238,5 +238,12 @@
   "sha256": "df1dbf6ac77ec651370de234abf7f38b7a7b1814c3ad5911d12ace457c7f99fd",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2027-01-01": {
+  "v": "vid/daily/2027-01-01.mp4",
+  "line": "You have no idea how happy you make me ♥",
+  "sha256": "89651b373634044195585c8034def5c1713e358095a9124f72bc4b6e64119d55",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
