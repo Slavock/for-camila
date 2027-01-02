@@ -245,5 +245,12 @@
   "sha256": "89651b373634044195585c8034def5c1713e358095a9124f72bc4b6e64119d55",
   "style": "holo",
   "font": "Caveat"
+ },
+ "2027-01-02": {
+  "v": "vid/daily/2027-01-02.mp4",
+  "line": "Out of everyone in the world, I got you. I still can't believe it.",
+  "sha256": "8e3440385a31afd4cc0c08fbbdadc8d4912301f61a5564f9a3aae9f587968ef3",
+  "style": "holo",
+  "font": "Caveat"
  }
 }
